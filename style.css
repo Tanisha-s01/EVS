@@ -1,0 +1,165 @@
+
+body {
+    font-family: Arial;
+    margin: 0;
+    background: #eef5ee;
+}
+
+header {
+    background: linear-gradient(to right, #064d24, #228b22);
+    color: white;
+    text-align: center;
+    padding: 30px;
+}
+
+header h1 {
+    font-size: 35px;
+    margin: 5px;
+}
+
+nav {
+    background: #123d25;
+    padding: 15px;
+    text-align: center;
+    position: sticky;
+    top: 0;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    margin: 15px;
+    font-weight: bold;
+}
+
+nav a:hover {
+    color: #a8f0a8;
+}
+
+.container {
+    width: 85%;
+    margin: 25px auto;
+}
+
+.hero {
+    background: white;
+    padding: 25px;
+    border-radius: 10px;
+    text-align: center;
+}
+
+.hero h2 {
+    color: darkgreen;
+}
+
+.stats {
+    display: flex;
+    gap: 15px;
+    margin: 20px 0;
+    flex-wrap: wrap;
+}
+
+.card {
+    background: white;
+    padding: 20px;
+    flex: 1;
+    min-width: 150px;
+    text-align: center;
+    border-radius: 10px;
+    box-shadow: 0 2px 6px #ccc;
+}
+
+.card h2 {
+    color: green;
+    font-size: 30px;
+}
+
+.section {
+    background: white;
+    padding: 25px;
+    margin: 20px 0;
+    border-radius: 10px;
+}
+
+h2 {
+    color: #176b35;
+}
+
+input, textarea, select {
+    width: 100%;
+    padding: 11px;
+    margin: 8px 0 15px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+    box-sizing: border-box;
+}
+
+button {
+    background: #16833a;
+    color: white;
+    padding: 12px 20px;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    margin: 5px 0;
+}
+
+button:hover {
+    background: #064d24;
+}
+
+.report {
+    background: #f3faf3;
+    padding: 15px;
+    margin: 15px 0;
+    border-left: 5px solid green;
+    border-radius: 5px;
+}
+
+.pending {
+    color: orange;
+    font-weight: bold;
+}
+
+.investigation {
+    color: blue;
+    font-weight: bold;
+}
+
+.resolved {
+    color: green;
+    font-weight: bold;
+}
+
+.awareness {
+    display: flex;
+    gap: 15px;
+    flex-wrap: wrap;
+}
+
+.awareness div {
+    background: #e5f3e5;
+    padding: 18px;
+    flex: 1;
+    min-width: 180px;
+    border-radius: 8px;
+}
+
+footer {
+    background: #123d25;
+    color: white;
+    text-align: center;
+    padding: 20px;
+    margin-top: 30px;
+}
+
+@media(max-width: 600px) {
+    .container {
+        width: 92%;
+    }
+
+    nav a {
+        display: inline-block;
+        margin: 7px;
+    }
+}
